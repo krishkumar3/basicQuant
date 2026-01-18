@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+numpy
+yfinance
+sqlalchemy
+scipy
+jinja2
+python-multipart
+requests
